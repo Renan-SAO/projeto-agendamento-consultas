@@ -1,62 +1,59 @@
-# Projeto de Agendamento de Consultas Médicas — Gestão de Riscos
+Projeto de Agendamento de Consultas Médicas — Gestão de Riscos
 
-## Descrição do projeto
+Descrição do projeto
 
 Este repositório reúne os artefatos de um exercício de gerenciamento de riscos e comunicação aplicado ao desenvolvimento de um aplicativo móvel para agendamento de consultas médicas.
 
-O aplicativo contempla cadastro de usuários, gestão da agenda médica, agendamento de consultas, notificações e integração com um sistema externo de prontuário. O projeto está em fase intermediária de desenvolvimento.
+O aplicativo contempla cadastro de usuários, gestão da agenda médica, agendamento de consultas, notificações e integração com um sistema externo de prontuário.
 
-## Objetivo do exercício
+Objetivo do exercício
 
-Identificar e analisar riscos do projeto, definir estratégias de resposta para os riscos mais relevantes e elaborar uma comunicação objetiva para os stakeholders. A Inteligência Artificial Generativa foi utilizada como apoio à organização e elaboração inicial dos artefatos, com revisão crítica do conteúdo.
+Identificar e analisar os riscos do projeto, definir estratégias de resposta para os riscos mais relevantes e elaborar uma comunicação objetiva para os stakeholders, utilizando Inteligência Artificial Generativa como ferramenta de apoio.
 
-## Cenário considerado
+Cenário utilizado
 
-O cenário é o estudo de caso proposto no material da unidade. Os principais desafios informados são:
+Foi utilizado o estudo de caso proposto no material da unidade, considerando os seguintes desafios:
 
-- instabilidade na integração com o sistema externo de prontuário, associada à documentação insuficiente da API e a mudanças recentes no sistema externo;
-- solicitações de alteração nos requisitos do fluxo de agendamento, incluindo novas validações e regras de negócio;
-- aumento da carga de trabalho da equipe e dificuldade para cumprir os prazos inicialmente estimados.
+Instabilidade na integração com o sistema externo de prontuário, devido à documentação insuficiente da API e mudanças recentes.
 
-A equipe é composta por quatro desenvolvedores e um tester. A integração com o sistema externo é crítica para a entrega.
+Alterações nos requisitos do fluxo de agendamento, incluindo novas validações e regras de negócio.
 
-## Organização do repositório
+Sobrecarga da equipe de desenvolvimento e dificuldades para cumprir os prazos inicialmente estimados.
 
-```text
-projeto-agendamento-consultas/
-├── README.md
-├── riscos/
-│   ├── identificacao.md
-│   ├── analise.md
-│   └── respostas.md
-└── comunicacao/
-    └── status-stakeholders.md
-```
+A equipe é composta por quatro desenvolvedores e um tester. A integração com o sistema externo é crítica para a entrega do projeto.
 
-- `riscos/identificacao.md`: relação dos riscos identificados, suas descrições e contextos de ocorrência.
-- `riscos/analise.md`: avaliação qualitativa de probabilidade, impacto, fatores condicionantes e prioridade.
-- `riscos/respostas.md`: estratégias de resposta e ações propostas para os riscos prioritários.
-- `comunicacao/status-stakeholders.md`: comunicação do status, riscos, ações em andamento e próximos passos em linguagem acessível.
+Artefatos desenvolvidos
 
-## Critérios e premissas da análise
+1. Identificação dos riscos
 
-A avaliação qualitativa utiliza as classificações **Baixa, Média e Alta** para probabilidade e impacto. A prioridade resulta da combinação desses dois fatores e deve ser revisada conforme novas informações forem obtidas. Como o estudo de caso não apresenta dados históricos, datas, orçamento ou estimativas detalhadas, as classificações são avaliações iniciais, não medições definitivas.
+Levantamento dos principais riscos do projeto, com descrição e contexto de ocorrência.
 
-As ações descritas são recomendações propostas para o cenário; não representam atividades confirmadas como já executadas.
+Acessar identificação dos riscos
 
-## Uso de Inteligência Artificial Generativa
+2. Análise dos riscos
 
-Um modelo de linguagem foi utilizado como apoio para estruturar a identificação de riscos, organizar a análise qualitativa, sugerir estratégias de resposta e elaborar a comunicação aos stakeholders. O conteúdo foi revisado para manter aderência às informações do cenário.
+Avaliação qualitativa dos riscos, considerando probabilidade, impacto, fatores condicionantes e prioridades.
 
-A IA pode sugerir riscos genéricos, deixar de considerar particularidades técnicas ou apresentar recomendações sem conhecer a capacidade real da equipe, os contratos e o histórico do projeto. Por isso, suas sugestões devem ser validadas pelo gerente do projeto e pela equipe. As classificações de probabilidade e impacto também exigem revisão à medida que surgirem evidências.
+Acessar análise dos riscos
 
-## Histórico de evolução
+3. Estratégias de resposta
 
-O repositório deve manter commits que representem a evolução dos artefatos. Sugestão de sequência:
+Definição das estratégias de resposta aos riscos prioritários, com justificativas e ações propostas.
 
-1. `docs: cria estrutura inicial e README do projeto`
-2. `docs: registra riscos identificados no cenário`
-3. `docs: adiciona análise qualitativa dos riscos`
-4. `docs: define estratégias de resposta aos riscos`
-5. `docs: adiciona comunicação de status aos stakeholders`
+Acessar estratégias de resposta
 
+4. Comunicação aos stakeholders
+
+Documento com a comunicação do status do projeto, principais riscos, ações propostas e próximos passos.
+
+Acessar comunicação aos stakeholders
+
+Uso de Inteligência Artificial Generativa
+
+A IA Generativa foi utilizada como apoio na identificação de riscos, organização da análise qualitativa, elaboração de estratégias de resposta e preparação da comunicação aos stakeholders.
+
+As sugestões foram revisadas considerando o cenário proposto. Entre as limitações observadas estão a possibilidade de recomendações genéricas e a falta de conhecimento sobre particularidades técnicas e operacionais do projeto. Por isso, a validação humana continua sendo essencial.
+
+Considerações finais
+
+A atividade permitiu compreender como a IA Generativa pode apoiar a gestão de riscos em projetos de software, contribuindo para organizar informações e estruturar possíveis respostas, sem substituir a análise crítica e a tomada de decisão humana.
