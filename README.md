@@ -51,7 +51,3 @@ Documento com a comunicação do status do projeto, principais riscos, ações p
 A IA Generativa foi utilizada como apoio na identificação de riscos, organização da análise qualitativa, elaboração de estratégias de resposta e preparação da comunicação aos stakeholders.
 
 As sugestões foram revisadas considerando o cenário proposto. Entre as limitações observadas estão a possibilidade de recomendações genéricas e a falta de conhecimento sobre particularidades técnicas e operacionais do projeto. Por isso, a validação humana continua sendo essencial.
-
-## Considerações finais
-
-A atividade permitiu compreender como a IA Generativa pode apoiar a gestão de riscos em projetos de software, contribuindo para organizar informações e estruturar possíveis respostas, sem substituir a análise crítica e a tomada de decisão humana.
